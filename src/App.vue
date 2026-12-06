@@ -15,6 +15,7 @@
       <nav class="footer__links">
         <router-link to="/movie">{{ settings.t('films') }}</router-link>
         <router-link to="/tv">{{ settings.t('serials') }}</router-link>
+        <router-link to="/pick">{{ settings.t('pick') }}</router-link>
         <router-link to="/favorites">{{ settings.t('favorites') }}</router-link>
         <router-link to="/search">{{ settings.t('searchLabel') }}</router-link>
       </nav>

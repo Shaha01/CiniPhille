@@ -17,6 +17,7 @@
         :class="{ 'is-active': isActive(item.url) }"
         @click="burger = false"
       >
+        <i v-if="item.hot" class="nav__hot" aria-hidden="true"></i>
         <span>{{ item.name }}</span>
         <b v-if="item.badge !== undefined" class="nav__badge" :class="{ 'is-zero': !item.badge }">{{ item.badge }}</b>
       </router-link>
@@ -74,6 +75,7 @@ const links = computed(() => [
   { name: settings.t('main'), url: '/' },
   { name: settings.t('films'), url: '/movie' },
   { name: settings.t('serials'), url: '/tv' },
+  { name: settings.t('pick'), url: '/pick', hot: true },
   { name: settings.t('favorites'), url: '/favorites', badge: favorites.count || 0 }
 ]);
 
@@ -181,6 +183,15 @@ onUnmounted(() => {
       background: rgba(255, 255, 255, .06);
       box-shadow: inset 0 -2px 0 var(--neon);
     }
+  }
+
+  &__hot {
+    width: 3px;
+    height: 12px;
+    border-radius: 1px;
+    background: var(--yellow);
+    box-shadow: 0 0 8px var(--yellow);
+    transform: skew(-20deg);
   }
 
   &__badge {

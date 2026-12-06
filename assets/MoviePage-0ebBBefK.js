@@ -1,0 +1,1 @@
+import{_ as t}from"./Media-B0rMTYXR.js";import{P as r,c,Q as s,o as _}from"./index-D5jE5deZ.js";const f={__name:"MoviePage",setup(n){const e=s("reload");return r((o,a)=>{e()}),(o,a)=>(_(),c(t,{type:"movie"}))}};export{f as default};

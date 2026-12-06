@@ -1,0 +1,1 @@
+import{_ as a}from"./Media-B0rMTYXR.js";import{P as r,c,Q as s,o as _}from"./index-D5jE5deZ.js";const f={__name:"TvPage",setup(n){const e=s("reload");return r((o,t)=>{e()}),(o,t)=>(_(),c(a,{type:"tv"}))}};export{f as default};

@@ -44,7 +44,8 @@ export const useFavorites = defineStore('favorites', () => {
         backdrop_path: item.backdrop_path || null,
         poster_path: item.poster_path || null,
         vote_average: item.vote_average || 0,
-        release_date: item.release_date || item.first_air_date || ''
+        release_date: item.release_date || item.first_air_date || '',
+        genre_ids: item.genre_ids || (item.genres || []).map((g) => g.id)
       })
     }
     save()

@@ -8,6 +8,7 @@
         </template>
       </div>
     </div>
+    <PickerCta />
     <Movies />
     <Tvs />
     <Top />
@@ -19,4 +20,5 @@ import Upcoming from '@/components/Upcoming/Upcoming.vue'
 import Movies from '@/components/MAT/Movies.vue'
 import Tvs from '@/components/MAT/Tvs.vue'
 import Top from '@/components/Top/Top.vue'
+import PickerCta from '@/components/Picker/PickerCta.vue'
 </script>

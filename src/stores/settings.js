@@ -75,7 +75,8 @@ const translations = {
     catalog: 'Catalog',
     person: 'Person',
     details: 'Details',
-    close: 'Close'
+    close: 'Close',
+    pick: 'What to watch'
   },
   'ru-RU': {
     main: 'Главная',
@@ -150,7 +151,8 @@ const translations = {
     catalog: 'Каталог',
     person: 'Персона',
     details: 'Детали',
-    close: 'Закрыть'
+    close: 'Закрыть',
+    pick: 'Что посмотреть'
   }
 }
 
