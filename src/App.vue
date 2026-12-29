@@ -22,7 +22,7 @@
     </div>
     <div class="wrap footer__bottom mono">
       <span>© {{ year }} SHA · CiniPhile</span>
-      <a class="credit" href="https://shaha01.github.io/Shakhriyor/" target="_blank" rel="noopener">
+      <a class="credit" href="https://abrorov.com/" target="_blank" rel="noopener">
         <span class="credit__label">{{ settings.t('footerCredit') }}</span>
         <span class="credit__name">Abrorov Shahriyor</span>
         <span class="credit__stripes" aria-hidden="true"><i></i><i></i><i></i></span>
